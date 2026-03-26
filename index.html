@@ -1,0 +1,67 @@
+DOCTYPE html>
+<html>
+<head>
+    <title>My Business Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .hero {
+            height: 100vh;
+            background: 
+                linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background: orange;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background: darkorange;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero">
+        <div>
+            <h1>Welcome to Investor Kitchen</h1>
+            <p>Delicious meals, made with love</p>
+            <button class="btn" onclick="showMessage()">Order Now</button>
+        </div>
+    </div>
+
+    <script>
+        function showMessage() {
+            alert("Enjoy your meal!");
+        }
+    </script>
+
+</body>
+</html>
